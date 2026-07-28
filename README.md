@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Mallikarjun A Y</h1>
-<h3 align="center">A passionate Aspiring Full Stack Web Developer.</h3>
+<h3 align="center">A Passionate Aspiring Full Stack Web Developer.</h3>
 
 - 🔭 I’m currently working on [Web Developement](https://github.com/mallik6/June_webDevelopment)
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Connect With Me:</h3>
 <p align="left">
 <a href="https://twitter.com/https://x.com/mallik__6" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="https://x.com/mallik__6" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/aymallikarjun" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aymallikarjun" height="30" width="40" /></a>
